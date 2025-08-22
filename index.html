@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayan • Personal Page</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 0; }
+    header { padding: 64px 24px; text-align: center; }
+    h1 { margin: 0 0 8px; font-size: 2.25rem; }
+    p.lead { margin: 0; opacity: .8 }
+    nav, main, footer { max-width: 880px; margin: 0 auto; padding: 24px; }
+    nav a { margin-right: 16px; text-decoration: none; }
+    .card { padding: 16px; border: 1px solid #eee; border-radius: 14px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I’m Ayan 👋</h1>
+    <p class="lead">Student • Developer • Building a College ERP</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="Java-Notes.md">Java Notes</a>
+    <a href="mailto:you@example.com">Contact</a>
+  </nav>
+  <main>
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>I enjoy full-stack dev (Python & MySQ), and I’m currently working on a College ERP.</p>
+    </section>
+    <section id="work" class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li>College ERP (frontend, admin, reports)</li>
+        <li>Mini apps on GitHub</li>
+      </ul>
+    </section>
+  </main>
+  <footer>© <span id="y"></span> Ayan</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
